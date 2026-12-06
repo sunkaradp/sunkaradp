@@ -11,19 +11,19 @@ Based in Hamburg, Germany. Open to DevOps, Platform, SRE and Cloud Engineering r
 ## Selected projects
 
 ### [AlertScope](https://github.com/sunkaradp/alertscope)
-Incident investigation for Kubernetes environments. It collects alert context, Prometheus metrics, Loki logs and pod information, then prepares a first-pass diagnosis for Slack. Includes a local observability stack and integrations for Amazon Bedrock and Vertex AI.
+Incident investigation for Kubernetes environments. It collects alert context, Prometheus metrics, Loki logs and pod information, then prepares a first-pass diagnosis for Slack. **Engineering:** Docker Compose, Docker, Helm, Terraform (AWS/GCP), GitHub Actions, Prometheus, Alertmanager, Loki, Grafana and Tempo. Includes integrations for Amazon Bedrock and Vertex AI.
 
 ### [Oncall Guard](https://github.com/sunkaradp/oncall-guard)
-A read-only incident investigation prototype using AWS Bedrock AgentCore. It reads scoped CloudWatch metrics and logs, applies tool-level access checks and requires human approval before a rollback can be proposed.
+A read-only incident investigation prototype using AWS Bedrock AgentCore. It reads scoped CloudWatch metrics and logs, applies tool-level access checks and requires human approval before a rollback can be proposed. **Engineering:** Python, boto3, AWS Lambda, IAM and CloudWatch. This is intentionally serverless; Docker is not required for its deployment model.
 
 ### [Kubernetes AI Remediation](https://github.com/sunkaradp/k3s-ai-remediation)
-A policy-controlled remediation prototype for k3s. It uses predefined runbooks, scoped RBAC and dry-run defaults. The model can choose an approved runbook, not generate arbitrary commands.
+A policy-controlled remediation prototype for k3s. It uses predefined runbooks, scoped RBAC and dry-run defaults. The model can choose an approved runbook, not generate arbitrary commands. **Engineering:** Docker, GHCR, Kustomize, Terraform for Hetzner, GitHub Actions, Trivy and Prometheus.
 
 ### [Deployment Dash Intelligence](https://github.com/sunkaradp/deployment-dash-intelligence)
-A read-only Kubernetes manifest analyzer. It checks YAML and JSON for configuration and security risks and reports the relevant file paths with suggested fixes. Includes a CLI, browser analyzer and GitHub Action.
+A read-only Kubernetes manifest analyzer. It checks YAML and JSON for configuration and security risks and reports the relevant file paths with suggested fixes. **Engineering:** TypeScript, Python/FastAPI, Docker for the optional API, GitHub Actions, SARIF and Kubescape integration. The public browser analyzer remains static and local-first.
 
 ### [Kubernetes Platform Intelligence](https://github.com/sunkaradp/k8s-platform-intelligence)
-An observe-only Kubernetes operator experiment. It reads Prometheus metrics, estimates possible node memory pressure and emits Kubernetes Warning Events. Tested on Minikube.
+An observe-only Kubernetes operator experiment. It reads Prometheus metrics, estimates possible node memory pressure and emits Kubernetes Warning Events. **Engineering:** Python, Docker, Helm, Kubernetes CRDs, RBAC, Prometheus and GitHub Actions. Tested on Minikube.
 
 ## Experience
 
