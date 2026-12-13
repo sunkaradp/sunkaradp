@@ -1,57 +1,41 @@
 # Durga Prasad Sunkara
 
-**DevOps / Platform Engineer | Kubernetes | AWS | Cloud Infrastructure | SRE**
+DevOps / Platform Engineer in Hamburg. 3+ years running Kubernetes, CI/CD and cloud infrastructure.
+Open to DevOps, Platform and SRE roles in Germany and the Netherlands from April 2027.
 
-I build and operate Kubernetes platforms, CI/CD pipelines and cloud infrastructure. My experience includes production Kubernetes operations, container platforms, infrastructure automation, observability and incident response.
+## What I do at work
 
-Based in Hamburg, Germany · Open to full-time DevOps, Platform and SRE roles across Germany and Europe.
+At AIcoo I ran the DevOps side of an LLM product:
 
-## Selected engineering work
+- k3s on Hetzner Cloud with Kustomize overlays for dev and staging
+- GitHub Actions on a self-hosted runner: build, push to GHCR, run migrations, deploy
+- Sealed Secrets, after removing a leaked secret from Git history and rotating the keys
+- Prometheus, Grafana, Loki and Promtail for metrics and logs
+- Restored a 158 MB PostgreSQL dump that failed with 61 schema-drift errors
+- Traced an "OOMKilled" crash loop to CPU throttling at startup; fixed it with CPU limits and a startup probe
 
-### [AlertScope](https://github.com/sunkaradp/alertscope) — Incident investigation and observability
-An Alertmanager webhook service that gathers Prometheus metrics, Loki logs and Kubernetes events to prepare incident analysis for Slack. Includes a local observability stack and deployment examples. The default LLM provider is a deterministic stub; Bedrock and Vertex AI are optional integrations.
+Before that: GitLab CI/CD and Kubernetes workloads at Skillmine (deploy time down 30%),
+and Terraform plus Ansible on AWS at Test Yantra (15 EC2 servers, setup from 2 days to 2 hours).
 
-### [Kubernetes Incident Remediation for k3s](https://github.com/sunkaradp/k3s-ai-remediation) — Policy-controlled remediation
-A FastAPI service combining alert context, rule-based and LLM-assisted diagnosis, policy evaluation and predefined runbooks. The model can select an allowlisted action, not generate shell commands. Includes observe, approval and auto policy modes, dry-run defaults and namespace-scoped RBAC. End-to-end cluster validation and approval integration remain tracked work.
+## Projects
 
-### [Deployment Dash Intelligence](https://github.com/sunkaradp/deployment-dash-intelligence) — Kubernetes manifest analysis
-A read-only Kubernetes YAML/JSON analyzer with a browser interface, Node.js CLI and composite GitHub Action. It reports configuration and container-hardening findings with evidence paths and remediation guidance, and can import SARIF reports. It does not connect to or modify a live cluster.
+**[Deployment Dash Intelligence](https://github.com/sunkaradp/deployment-dash-intelligence)**
+Checks Kubernetes manifests for risky settings before deploy. Browser, CLI and GitHub Action
+share one rules engine. [Live demo](https://sunkaradp.github.io/deployment-dash-intelligence/)
 
-Other repositories and experiments remain available in my GitHub profile.
+**[AlertScope](https://github.com/sunkaradp/alertscope)**
+Alertmanager webhook that collects metrics, logs and pod events for an alert and posts a summary
+to Slack. Runs locally with Docker Compose; deploys to GKE with Terraform, Helm and Argo CD.
 
-## Professional experience
+**[Oncall Guard](https://github.com/sunkaradp/oncall-guard)**
+Read-only on-call agent on AWS with IAM, hooks and guardrails, tested against 37 attack cases.
 
-**MLOps / DevOps Intern | AIcoo GmbH, Hamburg**  
-*April 2026 – September 2026*
+## Tools I use
 
-- Operated Kubernetes workloads and maintained the DevOps environment for an LLM-based coordinator platform on k3s in Hetzner Cloud.
-- Built 28 Kustomize manifests for development and staging, including Deployments and a PostgreSQL StatefulSet.
-- Built GitHub Actions pipelines with a self-hosted runner to build container images, publish to GHCR, run database migrations and deploy services.
-- Worked across secrets management, monitoring, operational runbooks and disaster recovery.
+Kubernetes (k3s), Docker, Helm, Kustomize · Terraform, Ansible · AWS, Hetzner Cloud
+GitHub Actions, GitLab CI · Prometheus, Grafana, Loki · Python, Bash, PostgreSQL, Linux
 
-**Master's Thesis | AIcoo GmbH / SRH University**  
-*October 2026 – present*
+## Writing
 
-- Building a Docker-based, reproducible pipeline for LLM-assisted extraction and analysis of emails from the Enron corpus.
-
-**Earlier experience**
-- DevOps Engineer | Skillmine Technology Consulting | April 2023 – August 2024
-- Junior DevOps Engineer | Test Yantra | November 2021 – February 2023
-- Software Associate | Tech Mahindra | March 2020 – September 2021
-
-## Technical focus
-
-- **Containers and orchestration:** Kubernetes, k3s, Docker, Helm, Kustomize
-- **Cloud and infrastructure:** AWS, Hetzner Cloud, Terraform, Linux
-- **CI/CD and GitOps:** GitHub Actions, self-hosted runners, GHCR, Argo CD
-- **Observability and operations:** Prometheus, Alertmanager, Grafana, Loki, Tempo, OpenTelemetry
-- **Development:** Python, FastAPI, PostgreSQL, Bash
-
-## Education
-
-**MSc Applied Data Science and Analytics | SRH University of Applied Sciences Hamburg**  
-Expected March 2027
-
-## Contact
-
-[Portfolio](https://sunkaradp.github.io) · [LinkedIn](https://www.linkedin.com/in/dpcloud) · [GitHub](https://github.com/sunkaradp)
+Short posts on real incidents: Postgres restores with schema drift, Terraform state, CPU throttling.
+[LinkedIn](https://www.linkedin.com/in/dpcloud) · [Portfolio](https://sunkaradp.github.io)
